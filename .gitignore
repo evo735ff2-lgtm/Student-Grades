@@ -1,0 +1,22 @@
+# Generated data files
+*.txt
+
+# Compiled output
+students
+students.exe
+*.o
+*.obj
+
+# Build directories
+build/
+cmake-build-*/
+
+# IDE files
+*.dev
+*.layout
+*.cbp
+.vscode/
+.idea/
+
+# Windows
+Thumbs.db
