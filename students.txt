@@ -1,0 +1,11 @@
+Name            Surname          HW1  HW2  HW3  HW4  HW5  HW6  HW7  Exam
+Vardas1         Pavarde1           3   10    8    1    7    4    6     2
+Vardas2         Pavarde2           9    8    4    6    3    4    8     7
+Vardas3         Pavarde3           8   10    9    8   10    9    8     8
+Vardas4         Pavarde4           7    8    8    3    8    5    7     4
+Vardas5         Pavarde5           6    7    9   10    6    8    7     9
+Vardas6         Pavarde6           4    5    6    7    8    9   10     5
+Vardas7         Pavarde7          10    9    8    7    6    5    4     6
+Vardas8         Pavarde8           5    6    7    8    9   10    3     8
+Vardas9         Pavarde9           3    4    5    6    7    8    9     7
+Vardas10        Pavarde10          8    7    6    5    4    3    2    10
